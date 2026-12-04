@@ -1,0 +1,11 @@
+name: premier workflow
+on: push
+jobs:
+  bonjour:
+    runs-on: ubuntu-latest
+    steps:
+      - users: actions/checkout@v6
+      - name: dire bonjour 
+        run: echo "bonjour depuis github actions " 
+      - name: dernier commit
+        run: git log --oneline -1
